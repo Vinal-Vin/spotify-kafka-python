@@ -14,15 +14,16 @@ and analyze the data stored.
 
 To install the project, follow these steps:
 
-1. Clone the repository:
+1. Kafka setup in WSL: https://pushy-purple-54c.notion.site/Vinal-Kumar-CS424-Research-Project-User-Manual-14222da999bb80f69776f096ef61b1de
+2. Clone the repository:
    ```sh
    git clone https://github.com/yourusername/cs424_project.git
    ```
-2. Navigate to the project directory:
+3. Navigate to the project directory:
    ```sh
    cd /path/to/your/project_folder
    ```
-3. Install the required dependencies:
+4. Install the required dependencies:
    ```sh
    pip install package_name
    ```
